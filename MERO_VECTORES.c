@@ -1,7 +1,8 @@
 #include <stdio.h>
+#include <stdlib.h>
 
-#define TAM_MIN 1
-#define TAM_MAX 100
+#define TAM_MIN 0
+#define TAM_MAX 99
 
 int main() {
     int tamano;
@@ -18,10 +19,10 @@ int main() {
 
     int Mero[tamano];
 
-    printf("\nIngrese los valores del vector Mero:\n");
+    srand(1);
+
     for (int i = 0; i < tamano; i++) {
-        printf("Mero[%d] = ", i);
-        scanf("%d", &Mero[i]);
+        Mero[i] = rand() % 100;
     }
 
     printf("\nContenido del vector Mero:\n");
@@ -31,6 +32,9 @@ int main() {
 
     printf("\n");
     return 0;
+}
+
+
 
 
 
